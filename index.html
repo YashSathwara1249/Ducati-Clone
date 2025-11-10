@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Ducati | HOME</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+      }
+      body {
+        background-color: white;
+        color: white;
+      }
+      .hero {
+        background-image: url("background.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 60vh;
+        width: 90%;
+        padding: 150px 5%;
+      }
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        display: flex;
+        padding: 20px;
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(5px);
+      }
+      nav .logo {
+        font-size: 2rem;
+        font-weight: bold;
+        letter-spacing: 3px;
+        color: #e10600;
+        cursor: pointer;
+      }
+      ul {
+        margin-top: 10px;
+        margin-left: 25%;
+        list-style: none;
+        display: flex;
+        justify-content: center;
+      }
+      ul li a {
+        text-decoration: none;
+        color: white;
+        margin: 35px;
+        font-weight: bold;
+      }
+      ul li a:hover {
+        color: #e10600;
+      }
+      .hero-content {
+        max-width: 600px;
+      }
+      .hero h1 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+      }
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 50px;
+        line-height: 1.6;
+      }
+      .btn {
+        background: #e10600;
+        color: #fff;
+        padding: 14px 35px;
+        border-radius: 50px;
+        font-weight: bold;
+        text-decoration: none;
+      }
+      .btn:hover {
+        background: #b00500;
+      }
+      .content {
+        height: 160vh;
+        background-color: #161616;
+      }
+      .content .feat1,
+      .feat2,
+      .feat3 {
+        background: #161616;
+        width: 100%;
+        display: flex;
+        height: 45vh;
+      }
+      .content h1 {
+        background-color: #161616;
+        font-family: "Poppins";
+        text-align: center;
+      }
+      .content .feat1 h2,
+      .feat2 h2,
+      .feat3 h2 {
+        position: absolute;
+        margin-left: 34%;
+        margin-top: 90px;
+        font-family: "Poppins";
+      }
+      .content .feat1 p,
+      .feat2 p,
+      .feat3 p {
+        position: absolute;
+        margin-top: 130px;
+        margin-left: 35%;
+        font-size: 1rem;
+        text-align: justify;
+        line-height: 1.8;
+        font-family: "Poppins", sans-serif;
+      }
+      .content .feat2 img {
+        margin-top: 70px;
+        margin-left: 30px;
+      }
+      .content .feat3 img {
+        margin-top: 70px;
+        margin-left: 30px;
+      }
+      .footer {
+        background-color: #111;
+        text-align: center;
+        padding: 60px 20px 40px;
+        font-size: 14px;
+        line-height: 1.8;
+      }
+      .footer-top {
+        margin-bottom: 30px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .ducati {
+        font-weight: 700;
+        font-size: 30px;
+        color: #bbb;
+        letter-spacing: 1px;
+      }
+      .divider {
+        color: white;
+        font-size: 20px;
+      }
+      .member {
+        font-weight: 400;
+        color: #aaa;
+        font-size: 20px;
+      }
+      .footer-links {
+        margin-bottom: 25px;
+      }
+      .footer-links a {
+        color: #aaa;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+      }
+      .footer-links a:hover {
+        color: #fff;
+      }
+      .footer-bottom {
+        font-size: 15px;
+        color: #888;
+      }
+      h1{
+        padding: 15px;
+      }
+      .red{
+        color: #e10600;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">DUCATI</div>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="models.html">MODELS</a></li>
+        <li><a href="special edition.html">SPECIAL EDITIONS</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="contact.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>50 Years of<br />Comforting Thrill Seekers</h1>
+        <p>Experience the evolution of power and precision. Ducati V4R represents the ultimate blend of design, speed, and passion for those who live to ride. </p>
+        <a class="btn" href="#">DISCOVER NOW</a>
+      </div>
+    </section>
+    <section class="content">
+      <h1>OUR TOP FEATURING</h1>
+      <div class="feat1">
+        <img src="lambo.png" height="250px" width="380px">
+        <h2 class="red">DUCATI LAMBROGHINI EDITION</h2>
+        <p>Complete with special livery, carbon fibre elements, a dry clutch and Akrapovič silencer<br>
+          this is the new Panigale V4 Lamborghini.<br>
+          PRICE: &#8377;72,00,000 onwards<br>
+          HORSE POWER: 208 BHP</p>
+      </div>
+      <div class="feat2">
+        <img src="advv4s.png" height="200px" width="325px">
+        <h2 class="red">DUCATI MULTISTRADA V4S</h2>
+        <p>Multistrada V4 is for those who want to comfortably explore all paths,without compromising on the<br>sports attitude that distinguishes every motorcycle built in Borgo Panigale.<br>PRICE: &#8377;23,50,000 onwards<br>HORSE POWER: 208 BHP</p>
+      </div>
+      <div class="feat3">
+        <img src="desert x discovery.png" height="200px" width="325px" />
+        <h2 class="red">DUCATI DESERTX DICOVERY</h2>
+        <p>Exploration. Fun. Performance. And a real craving to set off and head for the horizon. The identity of this bike <br />leaves no doubt just one look will have you dreaming of adventure.<br>PRICE: &#8377;23,27,900 onwards<br>HORSE POWER: 208 BHP</p>
+      </div>
+      <a href="models.html" style="margin-left: 40%; color: white; background-color: #e10600; padding: 15px; border:2px solid black; text-decoration: none; border-radius: 50px; font-weight: bold;">CHECK OTHER MODELS</a>
+    </section>
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="brand">
+          <span class="ducati">DUCATI</span>
+          <span class="divider">|</span>
+          <span class="member">Member of the Audi Group</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="models.html">TERMS OF USE</a>
+        <span class="divider">|</span>
+        <a href="special edition.html">PRIVACY INFORMATION</a>
+        <span class="divider">|</span>
+        <a href="contact.html">COOKIES INFORMATION</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright © 2023 Ducati Motor Holding S.p.A <br> A Sole Shareholder Company - A Company subject to the Management and Coordination activities of AUDI AG. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

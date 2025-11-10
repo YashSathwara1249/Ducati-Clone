@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Ducati | MODELS</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background-color: #161616;
+      color: white;
+      margin-top: 90px;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 0px;
+    }
+    .gallery-item {
+      text-align: center;
+      border: 1.5px solid;
+      border-radius: 0px;
+      margin: 10px;
+      padding: 4px;
+      color: black;
+      background: linear-gradient(to top, #fff 30%, #de1013 70%);
+    }
+    .gallery-item a {
+      color: black;
+      text-decoration: none;
+    }
+    .gallery-item:hover {
+      box-shadow: 2px 2px 20px#c5c7bc;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(5px);
+    }
+    nav .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 3px;
+      color: #e10600;
+      cursor: pointer;
+    }
+    ul {
+      margin-top: 10px;
+      margin-left: 25%;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    ul li a {
+      text-decoration: none;
+      color: white;
+      margin: 35px;
+      font-weight: bold;
+    }
+    ul li a:hover {
+      color: #e10600;
+    }
+    .spec-line {
+      display: flex;
+      justify-content: space-evenly;
+      margin: 0;
+      padding: 0;
+    }
+    .btn {
+      background: black;
+      color: white;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      width: 310px;
+      padding: 6px;
+      margin-bottom: 10px;
+      background: red;
+      color: white;
+    }
+    button:hover {
+      color: black;
+    }
+    button:after {
+      content: "";
+      background: white;
+      position: absolute;
+      z-index: -1;
+      left: -20%;
+      right: -20%;
+      top: 0;
+      bottom: 0;
+      transform: skewX(-45deg) scale(0, 1);
+      transition: all 0.5s;
+    }
+    button:hover:after {
+      transform: skewX(-45deg) scale(1, 1);
+      -webkit-transition: all 0.5s;
+      transition: all 0.5s;
+    }
+    .span1 {
+      color: red;
+    }
+    .footer {
+      background-color: #111;
+      text-align: center;
+      padding: 60px 20px 40px;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .footer-top {
+      margin-bottom: 30px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .ducati {
+      font-weight: 700;
+      font-size: 30px;
+      color: #bbb;
+      letter-spacing: 1px;
+    }
+    .divider {
+      color: white;
+      font-size: 20px;
+    }
+    .member {
+      font-weight: 400;
+      color: #aaa;
+      font-size: 20px;
+    }
+    .footer-links {
+      margin-bottom: 25px;
+    }
+    .footer-links a {
+      color: #aaa;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+    .footer-links a:hover {
+      color: #fff;
+    }
+    .footer-bottom {
+      font-size: 15px;
+      color: #888;
+    }
+    .middle{
+      padding: 30px;
+      font-size : 45px;
+      font-family: "Limelight", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+      letter-spacing: 2px;
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">DUCATI</div>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="models.html">MODELS</a></li>
+        <li><a href="special edition.html">SPECIAL EDITIONS</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="contact.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="gallery">
+    <center>
+      <h2 class="middle">Models</h2>
+    </center>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <a href="#">
+          <img src="Panigale v2.png" height="250px" width="380px" />
+          <h2>Ducati Panigale V2</h2>
+          <div>
+            <p class="spec-line">
+              <span><span class="span1">&#10003;</span>&nbsp;955cc Engine</span>
+              <span><span class="span1">&#10003;</span>&nbsp;152.8 BHP</span>
+            </p>
+            <p class="spec-line">
+              <span><span class="span1">&#10003;</span>&nbsp;104NM torque</span>
+              <span><span class="span1">&#10003;</span>&nbsp;200 KG</span>
+            </p>
+            <br />
+            <button class="btn" onclick="run()">BOOK NOW</button>
+          </div>
+        </a>
+      </div>
+      <div class="gallery-item">
+        <img src="v4s.png" height="250px" width="380px" />
+        <h2>Ducati Panigale V4S</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;1103cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;215 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;120.9NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;191 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Panigale v4r.png" height="250px" width="400px" />
+        <h2>Ducati Panigale V4R</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;998cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;218 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;113NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;195.5 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Desert X Discover.png" height="200px" width="325px" />
+        <h2>Ducati Desert X Discover</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;937cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;110 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;92NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;210 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Desert X Rally.png" height="200px" width="325px" />
+        <h2>Ducati Desert X Rally</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;937cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;110 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;92NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;211 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="DesertX.png" height="200px" width="325px" />
+        <h2>Ducati DesertX</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;937cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;110 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;92NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;203 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Diavel v4.png" height="200px" width="325px" />
+        <h2>Ducati Diavel V4</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;1158cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;166.28 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;126NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;236 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Monster.png" height="200px" width="325px" />
+        <h2>Ducati Monster</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;937cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;111 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;93NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;188 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="hypermotarad950rv.png" height="200px" width="325px" />
+        <h2>Ducati HyperMotard 950RV</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;937cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;114 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;96NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;200KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="hypermotarad698mono.png" height="250px" width="380px" />
+        <h2>Ducati HyperMotard 698 Mono</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;659cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;77.5 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;63NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;151 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Multistarda v4.png" height="250px" width="380px" />
+        <h2>Ducati Multistrada V4</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;1158cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;170 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;125NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;228 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Multistarda v4s.png" height="250px" width="380px" />
+        <h2>Ducati Multistrada V4S</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;1158cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;170 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;125NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;243KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Multistarda v4 Rally.png" height="250px" width="380px" />
+        <h2>Ducati Multistrada V4 Rally</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;1158cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;170 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;121NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;240 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Street Fighter v2.png" height="250px" width="380px" />
+        <h2>Ducati StreetFighter V2</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;955cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;150.59 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;101.4NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;200 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Street Fighter v4.png" height="250px" width="380px" />
+        <h2>Ducati StreetFighter V4</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;1103cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;208 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;123NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;201 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Street Fighter v4s.png" height="250px" width="380px" />
+        <h2>Ducati StreetFighter V4S</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;1103cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;208 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;123NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;193 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Super sport 950.png" height="250px" width="380px" />
+        <h2>Ducati SuperSport 950</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;937cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;110 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;93NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;210 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="Super sport 950S.png" height="250px" width="380px" />
+        <h2>Ducati SuperSport 950S</h2>
+        <div>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;937cc Engine</span>
+            <span><span class="span1">&#10003;</span>&nbsp;110 BHP</span>
+          </p>
+          <p class="spec-line">
+            <span><span class="span1">&#10003;</span>&nbsp;93NM Torque</span>
+            <span><span class="span1">&#10003;</span>&nbsp;210 KG</span>
+          </p>
+          <br />
+          <button class="btn" onclick="run()">BOOK NOW</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="brand">
+        <span class="ducati">DUCATI</span>
+        <span class="divider">|</span>
+        <span class="member">Member of the Audi Group</span>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="models.html">TERMS OF USE</a>
+      <span class="divider">|</span>
+      <a href="special edition.html">PRIVACY INFORMATION</a>
+      <span class="divider">|</span>
+      <a href="contact.html">COOKIES INFORMATION</a>
+    </div>
+    <div class="footer-bottom">
+      <p>
+        Copyright © 2023 Ducati Motor Holding S.p.A <br />
+        A Sole Shareholder Company - A Company subject to the Management and
+        Coordination activities of AUDI AG. All rights reserved.
+      </p>
+    </div>
+  </footer>
+  <script>
+    function run() {
+      alert("Your Bike is Booked!!");
+    }
+  </script>
+</body>
+
+</html>
